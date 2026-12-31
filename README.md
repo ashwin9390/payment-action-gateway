@@ -22,12 +22,10 @@ A design for letting AI agents *propose* payment actions (status lookups, refund
 |---|---|
 | [`docs/DESIGN.md`](docs/DESIGN.md) | Full design: architecture, 15 controls, token budget, threat model, residual risks |
 
-## Suggested next steps
+## Open questions
 
-1. Build a refund-only prototype of the gateway pipeline against a provider simulator.
-2. Write provider simulators and the fault-injection conformance suite described in section 15.
-3. Measure real token sizes, cache hit rates and the share of requests each routing path handles.
-4. Resolve the "verify" items listed at the end of section 15 against each provider's own documentation.
+Items I couldn't confirm against provider documentation are listed under "Open items to verify" at the end of section 15 of [`docs/DESIGN.md`](docs/DESIGN.md). Corrections and failure cases I've missed are welcome as issues.
+
 
 ## License
 
